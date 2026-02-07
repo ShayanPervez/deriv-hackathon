@@ -1,0 +1,33 @@
+{
+  "employees": [
+    {
+      "id": "EMP-001",
+      "name": "Ahmed",
+      "tenure_years": 5,
+      "tenure_months": 60,
+      "is_juvenile": false,
+      "leave_balance": 22
+    },
+    {
+      "id": "EMP-002",
+      "name": "Sarah",
+      "tenure_years": 0,
+      "tenure_months": 7,
+      "is_juvenile": false,
+      "leave_balance": 14
+    },
+    {
+      "id": "EMP-003",
+      "name": "Omar",
+      "tenure_years": 0,
+      "tenure_months": 2,
+      "is_juvenile": true,
+      "leave_balance": 4
+    }
+  ],
+  "work_logs": [],
+  "global_settings": {
+    "is_ramadan_period": false,
+    "current_date": "2026-01-25"
+  }
+}
